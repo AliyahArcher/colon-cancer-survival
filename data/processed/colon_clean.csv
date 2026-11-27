@@ -1,0 +1,930 @@
+id,rx,sex,age,node4,extent,obstruct,time,time_years,status
+1,Lev+5FU,Male,43,More than 4 nodes,Serosa,No,1521,4.164271047227926,1
+2,Lev+5FU,Male,63,0-4 nodes,Serosa,No,3087,8.451745379876797,0
+3,Obs,Female,71,More than 4 nodes,Muscle,No,963,2.6365503080082138,1
+4,Lev+5FU,Female,66,More than 4 nodes,Serosa,Yes,293,0.8021902806297057,1
+5,Obs,Male,69,More than 4 nodes,Serosa,No,659,1.8042436687200547,1
+6,Lev+5FU,Female,57,More than 4 nodes,Serosa,No,1767,4.837782340862423,1
+7,Lev,Male,77,More than 4 nodes,Serosa,No,420,1.1498973305954825,1
+8,Obs,Male,54,0-4 nodes,Serosa,No,3192,8.739219712525667,0
+9,Lev,Male,46,0-4 nodes,Serosa,No,3173,8.687200547570157,0
+10,Lev+5FU,Female,68,0-4 nodes,Serosa,No,3308,9.05681040383299,0
+11,Lev,Female,47,0-4 nodes,Serosa,No,2908,7.96167008898015,0
+12,Lev+5FU,Male,52,0-4 nodes,Serosa,No,3309,9.059548254620124,0
+13,Obs,Male,64,0-4 nodes,Serosa,No,2085,5.708418891170431,1
+14,Lev,Male,68,0-4 nodes,Serosa,Yes,2910,7.967145790554415,1
+15,Obs,Male,46,0-4 nodes,Serosa,Yes,2754,7.540041067761807,0
+16,Obs,Male,68,0-4 nodes,Serosa,No,3214,8.799452429842573,0
+17,Lev,Male,62,More than 4 nodes,Serosa,Yes,406,1.111567419575633,1
+18,Lev,Male,79,0-4 nodes,Serosa,Yes,522,1.429158110882957,1
+19,Lev+5FU,Female,34,0-4 nodes,Muscle,Yes,887,2.428473648186174,1
+20,Lev,Female,50,0-4 nodes,Serosa,No,3329,9.114305270362765,0
+21,Obs,Male,64,0-4 nodes,Serosa,Yes,2789,7.6358658453114305,1
+22,Lev,Male,56,0-4 nodes,Serosa,Yes,739,2.023271731690623,1
+23,Lev,Female,61,0-4 nodes,Serosa,No,709,1.9411362080766599,1
+24,Lev+5FU,Female,50,0-4 nodes,Muscle,No,2969,8.128678986995208,0
+25,Lev+5FU,Female,70,0-4 nodes,Serosa,No,2889,7.909650924024641,0
+26,Obs,Male,73,0-4 nodes,Serosa,No,1772,4.851471594798084,1
+27,Obs,Female,70,More than 4 nodes,Serosa,No,384,1.051334702258727,1
+28,Lev,Female,68,0-4 nodes,Serosa,No,968,2.650239561943874,1
+29,Obs,Female,56,More than 4 nodes,Serosa,Yes,218,0.5968514715947981,1
+30,Lev,Male,80,0-4 nodes,Serosa,No,133,0.36413415468856947,1
+31,Lev+5FU,Female,64,0-4 nodes,Submucosa,No,3238,8.865160848733744,0
+32,Lev+5FU,Female,33,0-4 nodes,Serosa,Yes,3019,8.265571526351813,0
+33,Obs,Female,49,0-4 nodes,Serosa,No,1745,4.777549623545517,1
+34,Obs,Male,47,0-4 nodes,Serosa,No,2527,6.91854893908282,1
+35,Lev+5FU,Female,56,0-4 nodes,Serosa,No,1387,3.7973990417522243,1
+36,Lev+5FU,Female,72,0-4 nodes,Serosa,No,3024,8.279260780287474,0
+37,Obs,Male,79,More than 4 nodes,Serosa,No,570,1.5605749486652978,1
+38,Obs,Female,64,0-4 nodes,Serosa,No,2815,7.707049965776865,0
+39,Lev,Male,61,0-4 nodes,Serosa,No,2901,7.942505133470226,0
+40,Lev,Male,58,More than 4 nodes,Serosa,No,553,1.514031485284052,1
+41,Lev+5FU,Male,75,0-4 nodes,Serosa,No,905,2.4777549623545516,1
+42,Obs,Female,39,0-4 nodes,Serosa,Yes,3030,8.295687885010267,0
+43,Obs,Male,71,0-4 nodes,Muscle,Yes,685,1.8754277891854894,1
+44,Lev,Female,58,0-4 nodes,Serosa,Yes,2740,7.501711156741957,0
+45,Lev+5FU,Male,40,0-4 nodes,Serosa,No,2899,7.9370294318959616,0
+46,Obs,Female,63,0-4 nodes,Serosa,No,2598,7.112936344969199,0
+47,Lev+5FU,Female,59,0-4 nodes,Submucosa,No,2840,7.775496235455168,0
+48,Lev,Female,59,0-4 nodes,Serosa,Yes,2802,7.671457905544147,0
+49,Lev+5FU,Male,59,More than 4 nodes,Serosa,No,2781,7.613963039014374,0
+50,Lev,Male,60,More than 4 nodes,Serosa,No,833,2.2806297056810405,1
+51,Obs,Female,68,0-4 nodes,Serosa,No,1290,3.5318275154004106,1
+52,Lev+5FU,Female,70,0-4 nodes,Serosa,No,1620,4.435318275154004,1
+53,Obs,Male,76,0-4 nodes,Serosa,No,2765,7.57015742642026,0
+54,Lev,Female,45,0-4 nodes,Serosa,No,2708,7.41409993155373,0
+55,Lev+5FU,Male,61,0-4 nodes,Muscle,No,2737,7.493497604380561,0
+56,Obs,Male,76,0-4 nodes,Serosa,No,1178,3.2251882272416155,1
+57,Lev,Male,53,0-4 nodes,Serosa,No,2765,7.57015742642026,0
+58,Lev+5FU,Female,63,More than 4 nodes,Serosa,No,2883,7.8932238193018485,0
+59,Obs,Female,65,More than 4 nodes,Serosa,No,2679,7.3347022587268995,0
+60,Obs,Female,57,0-4 nodes,Serosa,Yes,2925,8.008213552361397,0
+61,Lev,Male,80,0-4 nodes,Serosa,No,472,1.2922655715263518,1
+62,Lev,Male,58,0-4 nodes,Muscle,No,2772,7.5893223819301845,0
+63,Obs,Female,53,More than 4 nodes,Serosa,No,474,1.297741273100616,1
+64,Lev,Female,53,0-4 nodes,Serosa,Yes,2739,7.498973305954825,0
+65,Obs,Female,71,0-4 nodes,Serosa,No,365,0.999315537303217,1
+66,Lev+5FU,Female,66,0-4 nodes,Serosa,No,2653,7.263518138261465,0
+67,Lev+5FU,Male,49,More than 4 nodes,Serosa,No,2726,7.4633812457221085,0
+68,Obs,Male,60,More than 4 nodes,Serosa,No,774,2.1190965092402463,1
+69,Obs,Female,70,0-4 nodes,Submucosa,No,3078,8.427104722792608,0
+70,Obs,Female,40,0-4 nodes,Serosa,No,2133,5.839835728952772,1
+71,Lev+5FU,Female,55,0-4 nodes,Serosa,No,2127,5.823408624229979,1
+72,Lev+5FU,Female,56,More than 4 nodes,Serosa,No,400,1.0951403148528405,1
+73,Lev+5FU,Male,54,More than 4 nodes,Serosa,No,3185,8.720054757015742,0
+74,Obs,Female,49,More than 4 nodes,Serosa,Yes,1237,3.3867214236824092,1
+75,Lev,Female,71,More than 4 nodes,Serosa,No,1219,3.3374401095140316,1
+76,Obs,Female,67,0-4 nodes,Serosa,No,3017,8.2600958247775491,0
+77,Lev,Female,68,More than 4 nodes,Serosa,No,806,2.206707734428474,1
+78,Lev+5FU,Male,63,0-4 nodes,Serosa,No,2985,8.172484599589323,0
+79,Lev,Male,50,0-4 nodes,Serosa,Yes,2969,8.128678986995208,0
+80,Lev+5FU,Female,45,More than 4 nodes,Muscle,No,1995,5.462012320328542,1
+81,Lev,Male,66,0-4 nodes,Muscle,No,2958,8.098562628336756,0
+82,Obs,Female,46,0-4 nodes,Serosa,No,1133,3.1019849418206706,1
+83,Lev,Male,70,0-4 nodes,Muscle,No,1548,4.238193018480493,1
+84,Lev,Male,63,0-4 nodes,Muscle,Yes,3085,8.446269678302533,0
+85,Lev+5FU,Male,45,More than 4 nodes,Serosa,No,736,2.0150581793292264,1
+86,Lev,Female,49,0-4 nodes,Serosa,No,2789,7.6358658453114305,0
+87,Lev,Female,62,0-4 nodes,Muscle,No,3325,9.103353867214237,0
+88,Obs,Male,59,0-4 nodes,Serosa,No,381,1.0431211498973305,1
+89,Lev+5FU,Female,80,0-4 nodes,Serosa,No,2724,7.457905544147844,0
+90,Lev,Male,73,0-4 nodes,Serosa,Yes,997,2.729637234770705,1
+91,Obs,Male,46,More than 4 nodes,Serosa,No,413,1.1307323750855578,1
+92,Lev,Male,64,0-4 nodes,Serosa,No,708,1.9383983572895278,1
+93,Lev,Male,45,More than 4 nodes,Serosa,No,2765,7.57015742642026,0
+94,Lev+5FU,Female,26,More than 4 nodes,Contiguous,No,2869,7.854893908281999,0
+95,Lev+5FU,Male,66,0-4 nodes,Serosa,No,2918,7.989048596851472,0
+96,Lev,Male,67,0-4 nodes,Contiguous,No,2458,6.729637234770705,1
+97,Obs,Female,65,More than 4 nodes,Contiguous,No,459,1.2566735112936345,1
+98,Lev+5FU,Male,74,0-4 nodes,Serosa,No,2318,6.346338124572211,1
+99,Lev,Male,71,More than 4 nodes,Contiguous,No,569,1.5578370978781657,1
+100,Obs,Female,58,More than 4 nodes,Muscle,No,2077,5.686516084873374,1
+101,Obs,Male,59,More than 4 nodes,Serosa,No,1216,3.3292265571526354,1
+102,Lev,Male,61,More than 4 nodes,Serosa,No,171,0.4681724845995893,1
+103,Lev+5FU,Male,49,0-4 nodes,Serosa,No,712,1.949349760438056,1
+104,Lev+5FU,Female,50,More than 4 nodes,Serosa,No,614,1.68104038329911,1
+105,Obs,Female,75,0-4 nodes,Serosa,No,2849,7.800136892539356,0
+106,Obs,Male,68,0-4 nodes,Serosa,No,1530,4.188911704312115,1
+107,Lev,Female,60,More than 4 nodes,Serosa,No,402,1.1006160164271048,1
+108,Lev+5FU,Female,65,0-4 nodes,Serosa,No,1511,4.136892539356605,1
+109,Lev,Female,74,More than 4 nodes,Serosa,No,2828,7.742642026009582,0
+110,Lev+5FU,Female,52,0-4 nodes,Serosa,No,23,0.06297056810403832,1
+111,Lev+5FU,Male,64,More than 4 nodes,Serosa,No,2941,8.05201916495551,0
+112,Lev,Male,47,0-4 nodes,Serosa,No,755,2.0670773442847366,1
+113,Obs,Female,45,0-4 nodes,Submucosa,No,2815,7.707049965776865,0
+114,Obs,Male,61,More than 4 nodes,Serosa,Yes,761,2.083504449007529,1
+115,Lev,Male,53,0-4 nodes,Serosa,No,1839,5.034907597535934,1
+116,Obs,Male,60,More than 4 nodes,Serosa,Yes,2351,6.436687200547571,1
+117,Lev+5FU,Female,60,0-4 nodes,Serosa,No,2760,7.5564681724846,0
+118,Lev,Female,51,More than 4 nodes,Serosa,No,2951,8.07939767282683,0
+119,Lev+5FU,Female,60,0-4 nodes,Serosa,No,2820,7.7207392197125255,0
+120,Obs,Female,64,0-4 nodes,Serosa,No,1327,3.6331279945242985,1
+121,Lev+5FU,Female,52,0-4 nodes,Serosa,No,2678,7.3319644079397674,0
+122,Lev,Female,65,0-4 nodes,Serosa,No,226,0.6187542778918549,1
+123,Lev+5FU,Female,70,0-4 nodes,Serosa,No,2913,7.975359342915811,0
+124,Obs,Male,55,0-4 nodes,Serosa,No,2862,7.835728952772074,0
+125,Lev+5FU,Male,71,More than 4 nodes,Serosa,No,454,1.242984257357974,1
+126,Obs,Male,30,0-4 nodes,Muscle,No,2743,7.509924709103354,0
+127,Obs,Female,40,0-4 nodes,Serosa,No,1679,4.596851471594798,1
+128,Obs,Male,31,More than 4 nodes,Serosa,Yes,924,2.529774127310062,1
+129,Obs,Male,53,0-4 nodes,Muscle,No,721,1.9739904175222451,1
+130,Obs,Male,67,0-4 nodes,Serosa,No,709,1.9411362080766599,1
+131,Lev+5FU,Female,58,0-4 nodes,Serosa,No,961,2.631074606433949,1
+132,Lev+5FU,Female,79,0-4 nodes,Serosa,Yes,326,0.892539356605065,1
+133,Lev,Female,55,0-4 nodes,Muscle,No,2703,7.40041067761807,0
+134,Obs,Female,63,0-4 nodes,Serosa,No,289,0.7912388774811773,1
+135,Lev+5FU,Male,55,0-4 nodes,Serosa,Yes,2905,7.953456536618754,0
+136,Lev,Male,42,More than 4 nodes,Serosa,Yes,206,0.5639972621492129,1
+137,Obs,Male,56,0-4 nodes,Serosa,No,2618,7.167693360711842,0
+138,Lev,Female,64,More than 4 nodes,Serosa,No,283,0.7748117727583846,1
+139,Lev,Male,55,0-4 nodes,Serosa,Yes,2718,7.441478439425051,1
+140,Obs,Female,25,More than 4 nodes,Serosa,Yes,2826,7.737166324435318,0
+141,Lev+5FU,Male,59,0-4 nodes,Serosa,No,2916,7.983572895277208,0
+142,Lev,Male,28,More than 4 nodes,Serosa,No,499,1.3661875427789185,1
+143,Lev+5FU,Female,49,0-4 nodes,Serosa,No,2950,8.0766598220397,0
+144,Obs,Female,52,0-4 nodes,Submucosa,No,2899,7.9370294318959616,0
+145,Obs,Female,64,More than 4 nodes,Serosa,No,673,1.842573579739904,1
+146,Obs,Female,33,0-4 nodes,Serosa,Yes,3000,8.213552361396303,0
+147,Obs,Male,76,0-4 nodes,Serosa,No,2284,6.253251197809719,1
+148,Lev,Male,38,0-4 nodes,Serosa,No,362,0.9911019849418207,1
+149,Lev,Female,53,0-4 nodes,Serosa,Yes,2152,5.891854893908282,1
+150,Obs,Female,72,0-4 nodes,Serosa,Yes,2562,7.014373716632443,0
+151,Lev,Male,46,0-4 nodes,Serosa,No,2730,7.474332648870637,0
+152,Lev+5FU,Female,69,More than 4 nodes,Serosa,No,802,2.195756331279945,1
+153,Obs,Male,43,0-4 nodes,Serosa,Yes,1166,3.19233401779603,1
+154,Lev+5FU,Male,72,0-4 nodes,Serosa,Yes,1193,3.266255989048597,1
+155,Lev+5FU,Male,73,0-4 nodes,Serosa,Yes,45,0.12320328542094455,1
+156,Obs,Male,68,0-4 nodes,Serosa,No,2577,7.055441478439425,0
+157,Obs,Female,52,More than 4 nodes,Serosa,No,1136,3.1101984941820673,1
+158,Lev,Female,73,0-4 nodes,Serosa,Yes,2497,6.836413415468857,0
+159,Lev+5FU,Male,66,0-4 nodes,Serosa,Yes,2648,7.2498288843258045,0
+160,Obs,Female,75,0-4 nodes,Serosa,No,2458,6.729637234770705,0
+161,Lev,Male,43,More than 4 nodes,Serosa,Yes,1135,3.1074606433949348,1
+162,Lev+5FU,Female,57,0-4 nodes,Serosa,No,580,1.5879534565366187,1
+163,Obs,Male,74,More than 4 nodes,Serosa,Yes,485,1.3278576317590691,1
+164,Lev,Female,67,0-4 nodes,Serosa,No,2656,7.271731690622861,0
+165,Lev+5FU,Female,66,0-4 nodes,Serosa,No,806,2.206707734428474,1
+166,Obs,Male,57,0-4 nodes,Serosa,Yes,2435,6.666666666666667,0
+167,Lev+5FU,Female,81,0-4 nodes,Serosa,No,1439,3.9397672826830936,1
+168,Obs,Male,50,0-4 nodes,Serosa,No,717,1.9630390143737166,1
+169,Lev,Male,62,0-4 nodes,Serosa,Yes,2568,7.030800821355236,0
+170,Lev+5FU,Female,48,0-4 nodes,Serosa,No,2631,7.2032854209445585,0
+171,Lev+5FU,Male,45,0-4 nodes,Muscle,No,1474,4.035592060232717,0
+172,Lev,Male,46,0-4 nodes,Serosa,No,2593,7.099247091033539,1
+173,Lev+5FU,Female,72,0-4 nodes,Serosa,No,1550,4.243668720054757,1
+174,Obs,Female,55,0-4 nodes,Serosa,No,670,1.834360027378508,1
+175,Lev,Male,67,0-4 nodes,Serosa,Yes,430,1.1772758384668036,1
+176,Lev+5FU,Female,41,0-4 nodes,Serosa,No,2821,7.723477070499658,0
+177,Lev+5FU,Male,56,0-4 nodes,Submucosa,No,2672,7.315537303216975,0
+178,Lev+5FU,Male,50,0-4 nodes,Submucosa,No,2699,7.389459274469542,0
+179,Lev+5FU,Female,65,0-4 nodes,Muscle,No,2927,8.013689253935661,0
+180,Lev+5FU,Male,74,0-4 nodes,Serosa,No,993,2.7186858316221767,1
+181,Obs,Female,74,0-4 nodes,Serosa,No,2580,7.063655030800821,0
+182,Obs,Female,58,0-4 nodes,Serosa,No,2621,7.175906913073238,0
+183,Lev,Female,56,0-4 nodes,Serosa,No,2779,7.60848733744011,0
+184,Obs,Female,75,0-4 nodes,Muscle,No,2794,7.649555099247091,0
+185,Lev+5FU,Male,67,0-4 nodes,Serosa,No,2656,7.271731690622861,0
+186,Lev,Female,58,More than 4 nodes,Serosa,No,2513,6.880219028062971,0
+187,Lev+5FU,Female,58,0-4 nodes,Serosa,No,2488,6.811772758384668,0
+188,Lev,Male,41,More than 4 nodes,Serosa,No,1112,3.0444900752908968,1
+189,Lev,Male,72,More than 4 nodes,Serosa,No,2618,7.167693360711842,0
+190,Lev,Male,48,0-4 nodes,Serosa,No,795,2.1765913757700206,1
+191,Lev+5FU,Female,69,0-4 nodes,Serosa,No,363,0.9938398357289527,1
+192,Obs,Male,57,0-4 nodes,Serosa,Yes,949,2.598220396988364,1
+193,Lev+5FU,Female,45,0-4 nodes,Serosa,Yes,127,0.34770704996577684,1
+194,Lev+5FU,Female,76,0-4 nodes,Serosa,No,2871,7.860369609856263,0
+195,Obs,Male,59,0-4 nodes,Serosa,No,2558,7.003422313483915,0
+196,Obs,Female,66,0-4 nodes,Serosa,No,2083,5.702943189596167,1
+197,Obs,Female,65,0-4 nodes,Muscle,No,2747,7.520876112251882,0
+198,Lev,Male,69,0-4 nodes,Serosa,No,1105,3.025325119780972,1
+199,Lev+5FU,Female,32,More than 4 nodes,Serosa,No,490,1.3415468856947297,1
+200,Obs,Female,56,0-4 nodes,Muscle,No,2507,6.863791923340178,0
+201,Lev,Male,71,0-4 nodes,Serosa,No,961,2.631074606433949,1
+202,Lev,Male,75,More than 4 nodes,Serosa,No,1879,5.144421629021219,1
+203,Lev+5FU,Male,58,More than 4 nodes,Serosa,No,2592,7.096509240246407,0
+204,Obs,Female,40,0-4 nodes,Serosa,No,2552,6.9869952087611225,1
+205,Lev+5FU,Female,39,0-4 nodes,Submucosa,No,2474,6.7734428473648185,0
+206,Lev,Female,42,0-4 nodes,Serosa,No,2349,6.431211498973306,0
+207,Lev+5FU,Female,53,0-4 nodes,Submucosa,No,2835,7.761806981519507,0
+208,Obs,Male,43,0-4 nodes,Serosa,No,2761,7.559206023271732,0
+209,Obs,Female,51,0-4 nodes,Serosa,No,411,1.1252566735112937,1
+210,Lev,Male,77,0-4 nodes,Serosa,No,2720,7.446954140999315,0
+211,Lev,Male,67,0-4 nodes,Serosa,Yes,2495,6.830937713894593,0
+212,Obs,Male,41,More than 4 nodes,Serosa,No,462,1.264887063655031,1
+213,Lev+5FU,Male,63,0-4 nodes,Contiguous,Yes,2497,6.836413415468857,0
+214,Lev,Male,63,0-4 nodes,Muscle,No,2343,6.414784394250513,0
+215,Lev+5FU,Female,63,More than 4 nodes,Serosa,No,2630,7.200547570157426,0
+216,Lev+5FU,Female,58,More than 4 nodes,Serosa,Yes,2461,6.737850787132102,0
+217,Lev+5FU,Female,67,0-4 nodes,Contiguous,No,2747,7.520876112251882,0
+218,Lev+5FU,Male,55,More than 4 nodes,Serosa,Yes,2482,6.795345653661875,1
+219,Lev,Male,63,More than 4 nodes,Serosa,Yes,580,1.5879534565366187,1
+220,Lev,Male,77,0-4 nodes,Serosa,No,1215,3.326488706365503,1
+221,Lev,Male,43,0-4 nodes,Serosa,Yes,2525,6.913073237508556,0
+222,Lev+5FU,Female,78,0-4 nodes,Muscle,No,2842,7.780971937029432,0
+223,Obs,Female,51,More than 4 nodes,Serosa,No,1272,3.482546201232033,1
+224,Obs,Male,67,0-4 nodes,Serosa,Yes,438,1.1991786447638604,1
+225,Lev,Male,66,0-4 nodes,Serosa,No,2423,6.633812457221081,0
+226,Obs,Female,64,0-4 nodes,Contiguous,No,599,1.6399726214921286,1
+227,Obs,Female,75,0-4 nodes,Serosa,Yes,2706,7.408624229979466,0
+228,Lev,Male,53,0-4 nodes,Serosa,No,2683,7.345653661875428,1
+229,Lev,Male,48,0-4 nodes,Serosa,Yes,2723,7.455167693360712,0
+230,Obs,Female,59,0-4 nodes,Contiguous,No,1230,3.3675564681724848,1
+231,Obs,Female,60,0-4 nodes,Serosa,No,2731,7.477070499657769,0
+232,Obs,Male,42,0-4 nodes,Serosa,No,2313,6.33264887063655,0
+233,Lev,Male,60,0-4 nodes,Muscle,No,2484,6.80082135523614,0
+234,Lev+5FU,Male,58,0-4 nodes,Serosa,No,2754,7.540041067761807,0
+235,Lev+5FU,Male,59,0-4 nodes,Muscle,No,2725,7.460643394934976,1
+236,Obs,Female,70,0-4 nodes,Serosa,No,1295,3.5455167693360714,1
+237,Lev+5FU,Female,75,0-4 nodes,Serosa,No,2506,6.861054072553046,0
+238,Lev+5FU,Female,73,0-4 nodes,Serosa,No,2713,7.427789185489391,0
+239,Obs,Male,76,0-4 nodes,Serosa,No,2695,7.378507871321013,0
+240,Lev+5FU,Female,68,0-4 nodes,Serosa,No,1276,3.4934976043805612,1
+241,Lev,Male,61,0-4 nodes,Contiguous,No,2600,7.1184120465434635,0
+242,Lev+5FU,Male,76,0-4 nodes,Muscle,No,2352,6.439425051334703,0
+243,Lev+5FU,Female,56,0-4 nodes,Serosa,No,2775,7.597535934291581,0
+244,Lev,Female,55,0-4 nodes,Serosa,Yes,2442,6.685831622176591,0
+245,Obs,Female,60,0-4 nodes,Serosa,Yes,437,1.1964407939767283,1
+246,Lev,Male,72,More than 4 nodes,Serosa,No,1709,4.678986995208761,1
+247,Lev+5FU,Female,74,More than 4 nodes,Serosa,Yes,1607,4.399726214921286,1
+248,Lev+5FU,Female,62,0-4 nodes,Serosa,No,1637,4.48186173853525,1
+249,Lev,Female,76,0-4 nodes,Serosa,No,1117,3.058179329226557,1
+250,Lev+5FU,Male,72,0-4 nodes,Serosa,No,2732,7.479808350444901,0
+251,Lev,Male,57,0-4 nodes,Serosa,No,222,0.6078028747433265,1
+252,Obs,Female,39,0-4 nodes,Contiguous,No,2688,7.359342915811088,0
+253,Lev+5FU,Male,61,0-4 nodes,Serosa,No,2520,6.899383983572895,0
+254,Obs,Female,62,More than 4 nodes,Serosa,No,595,1.6290212183436004,1
+255,Lev,Male,70,0-4 nodes,Serosa,No,343,0.9390828199863107,1
+256,Obs,Female,70,0-4 nodes,Serosa,No,874,2.3928815879534566,1
+257,Lev,Female,57,More than 4 nodes,Serosa,Yes,232,0.6351813826146475,1
+258,Lev,Male,65,0-4 nodes,Muscle,No,2558,7.003422313483915,0
+259,Lev,Female,65,0-4 nodes,Serosa,No,2711,7.422313483915127,0
+260,Obs,Female,71,More than 4 nodes,Serosa,No,113,0.30937713894592744,1
+261,Lev,Female,70,0-4 nodes,Serosa,Yes,643,1.7604380561259412,1
+262,Obs,Female,36,0-4 nodes,Serosa,No,2413,6.606433949349761,0
+263,Lev,Male,48,0-4 nodes,Submucosa,No,2509,6.869267624914442,0
+264,Lev,Male,53,0-4 nodes,Serosa,No,2356,6.450376454483231,0
+265,Lev+5FU,Male,54,0-4 nodes,Serosa,No,1279,3.5017111567419574,1
+266,Lev,Male,58,0-4 nodes,Serosa,No,938,2.568104038329911,1
+267,Obs,Male,67,0-4 nodes,Serosa,No,2761,7.559206023271732,0
+268,Lev,Male,59,0-4 nodes,Serosa,Yes,2386,6.532511978097194,0
+269,Obs,Female,67,More than 4 nodes,Serosa,No,433,1.1854893908281998,1
+270,Lev+5FU,Female,60,0-4 nodes,Serosa,Yes,2445,6.694045174537988,0
+271,Lev,Female,70,0-4 nodes,Muscle,No,2280,6.242299794661191,0
+272,Obs,Male,76,0-4 nodes,Serosa,No,311,0.8514715947980835,1
+273,Lev+5FU,Male,60,0-4 nodes,Serosa,Yes,977,2.674880219028063,1
+274,Obs,Female,67,More than 4 nodes,Serosa,Yes,833,2.2806297056810405,1
+275,Lev,Male,53,0-4 nodes,Serosa,No,582,1.593429158110883,1
+276,Lev+5FU,Female,76,0-4 nodes,Serosa,No,2541,6.95687885010267,0
+277,Obs,Male,74,0-4 nodes,Serosa,No,238,0.6516084873374401,1
+278,Obs,Female,56,More than 4 nodes,Contiguous,Yes,2257,6.179329226557153,1
+279,Lev,Female,65,0-4 nodes,Muscle,No,2501,6.847364818617385,0
+280,Lev+5FU,Male,63,0-4 nodes,Serosa,No,1798,4.922655715263518,1
+281,Obs,Male,56,0-4 nodes,Serosa,No,883,2.4175222450376452,1
+282,Lev,Female,70,0-4 nodes,Serosa,No,2548,6.976043805612594,0
+283,Lev+5FU,Female,48,More than 4 nodes,Serosa,No,2527,6.91854893908282,0
+284,Lev,Male,45,0-4 nodes,Serosa,Yes,2263,6.195756331279945,0
+285,Lev,Female,68,More than 4 nodes,Serosa,No,706,1.9329226557152634,1
+286,Lev,Female,57,0-4 nodes,Muscle,No,2588,7.085557837097878,0
+287,Lev+5FU,Male,70,0-4 nodes,Muscle,No,2542,6.959616700889802,1
+288,Lev+5FU,Male,39,0-4 nodes,Serosa,No,1279,3.5017111567419574,0
+289,Obs,Male,46,0-4 nodes,Contiguous,No,1304,3.57015742642026,1
+290,Obs,Female,77,0-4 nodes,Serosa,Yes,2324,6.362765229295003,0
+291,Lev+5FU,Male,59,0-4 nodes,Serosa,Yes,2488,6.811772758384668,0
+292,Lev,Female,58,0-4 nodes,Serosa,No,2628,7.195071868583162,0
+293,Obs,Male,56,More than 4 nodes,Serosa,No,2800,7.665982203969883,0
+294,Lev+5FU,Male,68,0-4 nodes,Serosa,No,2456,6.72416153319644,0
+295,Obs,Female,57,0-4 nodes,Serosa,No,2503,6.852840520191649,0
+296,Lev+5FU,Female,44,0-4 nodes,Serosa,No,1446,3.9589322381930185,1
+297,Lev+5FU,Male,56,0-4 nodes,Serosa,No,641,1.754962354551677,1
+298,Obs,Male,67,0-4 nodes,Serosa,No,1788,4.895277207392197,1
+299,Lev+5FU,Male,62,More than 4 nodes,Muscle,No,2304,6.308008213552362,0
+300,Lev,Female,68,More than 4 nodes,Serosa,No,944,2.5845311430527036,1
+301,Lev,Male,61,0-4 nodes,Muscle,No,2679,7.3347022587268995,0
+302,Lev,Female,44,More than 4 nodes,Serosa,Yes,559,1.5304585900068446,1
+303,Lev,Female,52,More than 4 nodes,Serosa,No,2663,7.2908966461327855,0
+304,Lev,Male,51,More than 4 nodes,Serosa,Yes,647,1.7713894592744694,1
+305,Obs,Female,59,More than 4 nodes,Serosa,No,2697,7.383983572895278,0
+306,Lev+5FU,Male,61,0-4 nodes,Serosa,No,2538,6.9486652977412735,0
+307,Obs,Female,57,0-4 nodes,Serosa,No,2219,6.075290896646133,0
+308,Lev+5FU,Male,65,0-4 nodes,Serosa,No,2487,6.809034907597536,0
+309,Lev,Female,73,0-4 nodes,Serosa,Yes,2709,7.416837782340862,0
+310,Obs,Female,69,More than 4 nodes,Serosa,No,840,2.299794661190965,1
+311,Lev+5FU,Male,63,0-4 nodes,Serosa,No,2267,6.206707734428473,0
+312,Lev,Male,75,0-4 nodes,Muscle,No,2444,6.691307323750856,0
+313,Lev,Female,64,More than 4 nodes,Serosa,No,2393,6.551676933607118,0
+314,Obs,Female,56,0-4 nodes,Submucosa,No,2237,6.12457221081451,0
+315,Lev,Male,69,0-4 nodes,Serosa,No,2915,7.9808350444900755,0
+316,Lev,Female,64,0-4 nodes,Serosa,No,2467,6.754277891854894,0
+317,Lev,Female,74,0-4 nodes,Serosa,Yes,1092,2.9897330595482545,1
+318,Lev,Male,72,0-4 nodes,Muscle,No,2726,7.4633812457221085,0
+319,Lev,Male,58,0-4 nodes,Serosa,Yes,2764,7.567419575633128,0
+320,Lev+5FU,Female,74,More than 4 nodes,Contiguous,No,2592,7.096509240246407,0
+321,Obs,Female,61,0-4 nodes,Muscle,No,2730,7.474332648870637,0
+322,Obs,Female,74,0-4 nodes,Muscle,No,2287,6.261464750171116,1
+323,Lev+5FU,Male,64,More than 4 nodes,Serosa,No,2117,5.796030116358659,0
+324,Lev+5FU,Female,71,More than 4 nodes,Serosa,No,1668,4.566735112936345,1
+325,Obs,Female,66,0-4 nodes,Contiguous,No,528,1.4455852156057496,1
+326,Obs,Female,53,0-4 nodes,Serosa,Yes,2651,7.258042436687201,0
+327,Lev,Female,76,0-4 nodes,Serosa,Yes,2676,7.326488706365503,0
+328,Lev,Female,75,0-4 nodes,Muscle,Yes,1885,5.160848733744011,1
+329,Lev+5FU,Male,64,0-4 nodes,Serosa,No,2350,6.433949349760438,0
+330,Lev,Male,65,More than 4 nodes,Serosa,No,475,1.3004791238877482,1
+331,Obs,Female,57,More than 4 nodes,Serosa,No,1246,3.4113620807665983,1
+332,Lev,Male,65,0-4 nodes,Serosa,No,2204,6.034223134839151,0
+333,Obs,Male,53,0-4 nodes,Contiguous,No,2716,7.436002737850787,0
+334,Lev,Male,74,0-4 nodes,Serosa,No,797,2.1820670773442847,1
+335,Lev+5FU,Male,74,0-4 nodes,Serosa,No,2527,6.91854893908282,0
+336,Lev+5FU,Female,74,0-4 nodes,Serosa,No,2021,5.533196440793977,1
+337,Lev+5FU,Female,48,More than 4 nodes,Serosa,No,498,1.3634496919917864,1
+338,Lev,Male,58,More than 4 nodes,Serosa,No,885,2.42299794661191,1
+339,Lev+5FU,Female,74,0-4 nodes,Serosa,No,802,2.195756331279945,1
+340,Lev+5FU,Female,71,0-4 nodes,Serosa,No,2674,7.321013004791239,0
+341,Obs,Female,54,0-4 nodes,Serosa,No,743,2.0342231348391513,1
+342,Lev+5FU,Male,80,0-4 nodes,Muscle,No,2517,6.891170431211499,0
+343,Lev,Male,70,More than 4 nodes,Serosa,No,349,0.9555099247091033,1
+344,Lev+5FU,Male,70,0-4 nodes,Serosa,Yes,2723,7.455167693360712,0
+345,Obs,Male,70,0-4 nodes,Serosa,No,775,2.1218343600273784,1
+346,Obs,Male,71,0-4 nodes,Serosa,No,2326,6.368240930869268,0
+347,Obs,Male,59,0-4 nodes,Serosa,No,1134,3.1047227926078027,1
+348,Lev,Male,47,0-4 nodes,Serosa,No,602,1.648186173853525,1
+349,Lev,Male,63,0-4 nodes,Serosa,No,2547,6.973305954825462,0
+350,Lev,Female,69,More than 4 nodes,Serosa,No,940,2.5735797399041753,1
+351,Lev+5FU,Female,73,0-4 nodes,Serosa,No,2496,6.833675564681725,0
+352,Obs,Male,67,0-4 nodes,Serosa,No,2628,7.195071868583162,0
+353,Lev+5FU,Female,55,0-4 nodes,Serosa,No,2353,6.442162902121835,0
+354,Obs,Male,45,0-4 nodes,Serosa,No,2184,5.979466119096509,0
+355,Lev+5FU,Female,78,0-4 nodes,Serosa,Yes,2219,6.075290896646133,0
+356,Lev,Male,80,0-4 nodes,Serosa,No,191,0.5229295003422314,1
+357,Obs,Male,55,More than 4 nodes,Serosa,No,421,1.1526351813826146,1
+358,Lev+5FU,Female,64,More than 4 nodes,Serosa,Yes,2362,6.466803559206023,0
+359,Lev,Female,60,More than 4 nodes,Serosa,No,952,2.6064339493497606,1
+360,Lev+5FU,Female,74,More than 4 nodes,Serosa,No,911,2.4941820670773445,1
+361,Lev,Female,61,0-4 nodes,Serosa,No,1851,5.06776180698152,1
+362,Obs,Male,64,0-4 nodes,Muscle,No,2423,6.633812457221081,0
+363,Obs,Female,48,0-4 nodes,Serosa,No,464,1.270362765229295,1
+364,Lev,Male,76,0-4 nodes,Serosa,No,443,1.212867898699521,1
+365,Lev+5FU,Female,76,More than 4 nodes,Serosa,No,186,0.5092402464065708,1
+366,Lev,Female,50,0-4 nodes,Serosa,No,2545,6.967830253251198,0
+367,Lev,Male,56,0-4 nodes,Contiguous,No,356,0.974674880219028,1
+368,Lev+5FU,Female,42,More than 4 nodes,Serosa,No,484,1.325119780971937,1
+369,Lev,Female,72,0-4 nodes,Serosa,No,382,1.0458590006844628,1
+370,Obs,Female,68,More than 4 nodes,Serosa,No,1021,2.7953456536618755,1
+371,Lev,Male,49,0-4 nodes,Muscle,No,2472,6.767967145790554,0
+372,Lev,Male,64,More than 4 nodes,Serosa,No,2352,6.439425051334703,0
+373,Obs,Female,70,0-4 nodes,Muscle,No,2486,6.806297056810404,0
+374,Lev+5FU,Male,50,0-4 nodes,Contiguous,No,324,0.8870636550308009,1
+375,Obs,Male,74,0-4 nodes,Serosa,No,2517,6.891170431211499,0
+376,Lev,Female,37,0-4 nodes,Serosa,No,2613,7.15400410677618,0
+377,Lev+5FU,Female,75,0-4 nodes,Serosa,No,2450,6.707734428473648,0
+378,Obs,Female,56,0-4 nodes,Serosa,No,770,2.108145106091718,1
+379,Lev+5FU,Male,74,0-4 nodes,Serosa,No,2490,6.8172484599589325,0
+380,Obs,Male,63,0-4 nodes,Serosa,No,1548,4.238193018480493,1
+381,Lev,Male,56,0-4 nodes,Muscle,No,2449,6.704996577686516,0
+382,Lev+5FU,Male,42,More than 4 nodes,Serosa,No,2299,6.294318959616701,0
+383,Lev,Male,63,More than 4 nodes,Serosa,No,1252,3.4277891854893907,1
+384,Lev,Female,62,0-4 nodes,Serosa,No,730,1.998631074606434,1
+385,Lev+5FU,Female,33,0-4 nodes,Serosa,No,2460,6.7351129363449695,0
+386,Obs,Female,50,More than 4 nodes,Serosa,No,499,1.3661875427789185,1
+387,Lev,Male,73,More than 4 nodes,Serosa,No,129,0.3531827515400411,1
+388,Lev+5FU,Female,61,More than 4 nodes,Serosa,No,52,0.14236824093086928,1
+389,Obs,Male,70,0-4 nodes,Serosa,Yes,2171,5.943874058863792,1
+390,Lev,Female,38,0-4 nodes,Serosa,No,1178,3.2251882272416155,1
+391,Obs,Female,64,0-4 nodes,Serosa,Yes,1915,5.242984257357974,1
+392,Lev,Female,39,0-4 nodes,Serosa,No,2572,7.041752224503765,0
+393,Lev+5FU,Female,47,0-4 nodes,Serosa,No,2590,7.091033538672143,0
+394,Obs,Male,76,More than 4 nodes,Serosa,No,215,0.5886379192334018,1
+395,Obs,Male,65,0-4 nodes,Serosa,No,2325,6.365503080082136,0
+396,Lev,Female,43,More than 4 nodes,Serosa,Yes,961,2.631074606433949,1
+397,Lev,Male,72,0-4 nodes,Serosa,No,2691,7.367556468172484,0
+398,Obs,Male,33,0-4 nodes,Serosa,No,2574,7.047227926078029,0
+399,Lev+5FU,Male,66,More than 4 nodes,Serosa,No,2540,6.954140999315538,0
+400,Lev+5FU,Female,74,0-4 nodes,Serosa,No,2364,6.4722792607802875,0
+401,Lev+5FU,Male,54,0-4 nodes,Serosa,No,2472,6.767967145790554,0
+402,Obs,Male,44,More than 4 nodes,Serosa,No,409,1.1197809719370295,1
+403,Obs,Male,75,More than 4 nodes,Muscle,Yes,961,2.631074606433949,1
+404,Lev,Male,58,More than 4 nodes,Serosa,No,2449,6.704996577686516,0
+405,Lev,Male,48,More than 4 nodes,Muscle,No,2520,6.899383983572895,0
+406,Lev+5FU,Female,64,0-4 nodes,Serosa,No,916,2.507871321013005,1
+407,Lev,Male,49,0-4 nodes,Serosa,No,2227,6.09719370294319,0
+408,Obs,Female,55,More than 4 nodes,Serosa,No,2394,6.55441478439425,0
+409,Lev+5FU,Male,60,0-4 nodes,Serosa,No,2029,5.555099247091033,0
+410,Obs,Male,67,0-4 nodes,Serosa,No,2487,6.809034907597536,0
+411,Lev+5FU,Male,79,0-4 nodes,Muscle,No,2052,5.618069815195072,1
+412,Lev,Male,57,0-4 nodes,Serosa,No,2690,7.364818617385352,0
+413,Obs,Female,22,0-4 nodes,Serosa,No,2234,6.116358658453114,0
+414,Obs,Male,59,0-4 nodes,Serosa,Yes,537,1.4702258726899384,1
+415,Lev+5FU,Female,66,0-4 nodes,Serosa,Yes,2277,6.234086242299795,0
+416,Lev,Male,54,0-4 nodes,Contiguous,No,729,1.995893223819302,1
+417,Obs,Male,58,0-4 nodes,Muscle,No,2194,6.006844626967831,0
+418,Obs,Female,36,More than 4 nodes,Serosa,Yes,2551,6.98425735797399,0
+419,Obs,Male,52,0-4 nodes,Serosa,No,1692,4.632443531827516,1
+420,Obs,Female,61,0-4 nodes,Serosa,No,758,2.0752908966461328,1
+421,Lev,Female,76,0-4 nodes,Serosa,No,2079,5.691991786447638,1
+422,Lev,Female,58,More than 4 nodes,Serosa,No,720,1.9712525667351128,1
+423,Lev,Male,52,More than 4 nodes,Serosa,No,2380,6.5160848733744015,0
+424,Obs,Male,72,0-4 nodes,Serosa,No,845,2.3134839151266258,1
+425,Lev,Male,74,0-4 nodes,Serosa,No,2416,6.614647501711157,0
+426,Obs,Male,62,More than 4 nodes,Muscle,No,863,2.3627652292950034,1
+427,Obs,Female,46,0-4 nodes,Serosa,No,1363,3.7316906228610542,1
+428,Obs,Male,66,0-4 nodes,Serosa,No,2528,6.921286789869952,0
+429,Lev+5FU,Male,52,More than 4 nodes,Serosa,No,1145,3.134839151266256,1
+430,Lev+5FU,Female,38,More than 4 nodes,Serosa,No,499,1.3661875427789185,1
+431,Obs,Male,61,0-4 nodes,Serosa,No,242,0.6625598904859685,1
+432,Obs,Female,60,0-4 nodes,Serosa,No,2294,6.28062970568104,0
+433,Lev,Female,68,0-4 nodes,Serosa,No,858,2.349075975359343,1
+434,Lev,Female,53,More than 4 nodes,Serosa,No,122,0.33401779603011633,1
+435,Lev+5FU,Male,58,0-4 nodes,Serosa,No,2682,7.342915811088296,0
+436,Obs,Male,64,0-4 nodes,Serosa,No,1818,4.97741273100616,1
+437,Obs,Male,68,0-4 nodes,Serosa,Yes,2532,6.93223819301848,0
+438,Obs,Male,62,More than 4 nodes,Contiguous,No,331,0.9062286105407256,1
+439,Obs,Male,70,0-4 nodes,Serosa,No,1048,2.869267624914442,1
+440,Lev+5FU,Male,57,0-4 nodes,Serosa,No,2513,6.880219028062971,0
+441,Lev+5FU,Female,66,0-4 nodes,Contiguous,No,340,0.9308692676249144,1
+442,Lev,Female,59,More than 4 nodes,Serosa,No,1850,5.065023956194388,1
+443,Lev,Male,75,0-4 nodes,Serosa,No,2332,6.38466803559206,0
+444,Lev+5FU,Male,77,0-4 nodes,Serosa,No,2279,6.239561943874059,0
+445,Lev,Male,57,More than 4 nodes,Serosa,No,1041,2.8501026694045173,1
+446,Obs,Male,72,0-4 nodes,Muscle,No,1790,4.900752908966461,1
+447,Lev+5FU,Female,64,0-4 nodes,Serosa,Yes,304,0.8323066392881588,1
+448,Lev+5FU,Male,33,0-4 nodes,Serosa,No,2517,6.891170431211499,0
+449,Lev+5FU,Female,62,0-4 nodes,Serosa,No,2156,5.90280629705681,0
+450,Lev+5FU,Male,70,0-4 nodes,Serosa,No,1388,3.800136892539357,1
+451,Lev,Female,55,0-4 nodes,Serosa,Yes,2544,6.965092402464066,0
+452,Obs,Male,32,More than 4 nodes,Serosa,Yes,1852,5.070499657768652,0
+453,Obs,Female,64,0-4 nodes,Muscle,Yes,2122,5.809719370294319,0
+454,Obs,Female,48,0-4 nodes,Contiguous,No,2577,7.055441478439425,0
+455,Lev,Male,68,0-4 nodes,Serosa,No,2023,5.538672142368241,1
+456,Lev+5FU,Female,59,0-4 nodes,Serosa,No,1201,3.2881587953456535,1
+457,Obs,Male,68,More than 4 nodes,Serosa,No,901,2.4668035592060233,1
+458,Lev,Female,50,0-4 nodes,Serosa,No,2385,6.529774127310062,0
+459,Obs,Female,41,0-4 nodes,Serosa,Yes,663,1.8151950718685832,1
+460,Lev,Female,69,0-4 nodes,Serosa,No,2506,6.861054072553046,0
+461,Lev+5FU,Male,46,0-4 nodes,Muscle,No,2332,6.38466803559206,0
+462,Obs,Male,43,0-4 nodes,Serosa,No,2176,5.9575633127994525,0
+463,Lev+5FU,Male,68,0-4 nodes,Serosa,No,1212,3.3182751540041067,1
+464,Lev,Male,73,0-4 nodes,Serosa,No,890,2.43668720054757,1
+465,Lev+5FU,Female,66,0-4 nodes,Contiguous,No,302,0.8268309377138946,1
+466,Obs,Female,60,0-4 nodes,Serosa,No,2396,6.5598904859685145,0
+467,Lev+5FU,Male,74,0-4 nodes,Serosa,No,2481,6.792607802874743,0
+468,Lev,Male,68,0-4 nodes,Serosa,No,316,0.865160848733744,1
+469,Lev+5FU,Female,60,0-4 nodes,Serosa,Yes,2245,6.146475017111568,0
+470,Obs,Male,71,0-4 nodes,Contiguous,No,2447,6.699520876112252,0
+471,Obs,Male,76,0-4 nodes,Submucosa,No,2213,6.05886379192334,0
+472,Obs,Male,57,More than 4 nodes,Muscle,No,1070,2.9295003422313486,1
+473,Lev,Female,33,More than 4 nodes,Serosa,No,439,1.2019164955509924,1
+474,Lev,Male,54,0-4 nodes,Serosa,No,905,2.4777549623545516,1
+475,Obs,Male,68,More than 4 nodes,Serosa,No,1723,4.717316906228611,1
+476,Obs,Female,70,More than 4 nodes,Muscle,No,241,0.6598220396988365,1
+477,Obs,Male,66,More than 4 nodes,Serosa,No,1314,3.597535934291581,1
+478,Lev,Female,45,0-4 nodes,Serosa,Yes,438,1.1991786447638604,1
+479,Lev,Female,61,0-4 nodes,Serosa,No,1981,5.423682409308693,0
+480,Obs,Female,74,0-4 nodes,Serosa,No,2195,6.009582477754963,0
+481,Obs,Male,47,0-4 nodes,Serosa,Yes,1101,3.0143737166324436,1
+482,Lev+5FU,Female,58,More than 4 nodes,Serosa,Yes,79,0.216290212183436,1
+483,Obs,Male,73,0-4 nodes,Serosa,No,976,2.6721423682409307,1
+484,Lev,Male,61,More than 4 nodes,Serosa,No,664,1.8179329226557153,1
+485,Obs,Female,44,0-4 nodes,Serosa,No,2299,6.294318959616701,0
+486,Lev+5FU,Male,56,More than 4 nodes,Serosa,No,279,0.7638603696098563,1
+487,Lev,Female,66,More than 4 nodes,Serosa,No,1037,2.839151266255989,1
+488,Obs,Female,30,More than 4 nodes,Serosa,No,692,1.894592744695414,1
+489,Lev+5FU,Female,67,More than 4 nodes,Serosa,No,2174,5.952087611225188,1
+490,Lev,Female,74,0-4 nodes,Serosa,No,2144,5.8699520876112254,0
+491,Lev,Female,74,0-4 nodes,Serosa,No,2058,5.634496919917864,0
+492,Obs,Male,56,0-4 nodes,Serosa,No,2485,6.803559206023272,0
+493,Lev+5FU,Female,60,0-4 nodes,Serosa,No,2410,6.598220396988364,0
+494,Lev,Female,54,0-4 nodes,Muscle,Yes,2565,7.02258726899384,0
+495,Lev+5FU,Female,74,0-4 nodes,Muscle,No,884,2.4202600958247777,1
+496,Lev+5FU,Female,45,0-4 nodes,Serosa,No,389,1.0650239561943875,1
+497,Lev+5FU,Female,81,0-4 nodes,Serosa,No,692,1.894592744695414,1
+498,Lev+5FU,Male,73,0-4 nodes,Serosa,Yes,642,1.757700205338809,1
+499,Lev,Male,71,0-4 nodes,Serosa,Yes,846,2.316221765913758,1
+500,Lev+5FU,Male,70,0-4 nodes,Serosa,No,2203,6.031485284052019,0
+501,Lev+5FU,Male,66,0-4 nodes,Serosa,No,2164,5.924709103353867,0
+502,Lev+5FU,Female,71,More than 4 nodes,Serosa,No,1273,3.485284052019165,1
+503,Obs,Male,48,More than 4 nodes,Muscle,No,2393,6.551676933607118,0
+504,Lev+5FU,Female,55,0-4 nodes,Serosa,No,862,2.3600273785078714,1
+505,Lev+5FU,Female,72,0-4 nodes,Muscle,No,2331,6.381930184804928,0
+506,Lev,Male,57,0-4 nodes,Serosa,No,2264,6.198494182067077,0
+507,Lev+5FU,Male,57,More than 4 nodes,Serosa,No,144,0.3942505133470226,1
+508,Obs,Male,38,0-4 nodes,Serosa,No,2429,6.650239561943874,0
+509,Lev,Male,52,0-4 nodes,Serosa,Yes,723,1.9794661190965093,1
+510,Obs,Male,57,0-4 nodes,Serosa,No,2530,6.926762491444216,0
+511,Lev,Female,33,0-4 nodes,Serosa,No,1568,4.292950034223135,1
+512,Obs,Female,39,0-4 nodes,Muscle,No,2292,6.275154004106776,0
+513,Lev,Male,61,0-4 nodes,Serosa,No,2252,6.165639972621492,0
+514,Lev+5FU,Female,71,0-4 nodes,Serosa,No,2408,6.5927446954141,0
+515,Lev,Male,58,0-4 nodes,Serosa,No,2555,6.995208761122519,0
+516,Lev+5FU,Female,66,More than 4 nodes,Serosa,No,276,0.75564681724846,1
+517,Obs,Female,59,0-4 nodes,Muscle,No,1896,5.190965092402464,1
+518,Lev+5FU,Female,43,0-4 nodes,Serosa,Yes,2147,5.878165639972622,0
+519,Obs,Male,66,0-4 nodes,Serosa,No,2269,6.2121834360027375,0
+520,Obs,Female,48,0-4 nodes,Serosa,No,2391,6.546201232032854,0
+521,Lev+5FU,Male,68,0-4 nodes,Serosa,No,1424,3.898699520876112,1
+522,Obs,Female,72,More than 4 nodes,Serosa,No,2257,6.179329226557153,0
+523,Lev+5FU,Female,77,More than 4 nodes,Contiguous,No,2381,6.5188227241615335,0
+524,Lev+5FU,Female,68,0-4 nodes,Serosa,Yes,2103,5.757700205338809,0
+525,Obs,Female,44,0-4 nodes,Contiguous,No,2210,6.050650239561944,0
+526,Lev+5FU,Female,63,0-4 nodes,Serosa,No,2530,6.926762491444216,0
+527,Lev,Male,66,0-4 nodes,Serosa,No,2386,6.532511978097194,0
+528,Lev,Male,50,0-4 nodes,Serosa,No,219,0.5995893223819302,1
+529,Lev,Male,72,0-4 nodes,Serosa,No,486,1.3305954825462012,1
+530,Lev+5FU,Male,40,More than 4 nodes,Serosa,No,1246,3.4113620807665983,1
+531,Lev,Male,49,More than 4 nodes,Serosa,No,2138,5.853524982888432,0
+532,Lev+5FU,Female,56,0-4 nodes,Serosa,No,2439,6.677618069815195,0
+533,Obs,Male,61,0-4 nodes,Muscle,No,2231,6.108145106091718,0
+534,Obs,Male,65,More than 4 nodes,Serosa,No,384,1.051334702258727,1
+535,Lev+5FU,Male,65,0-4 nodes,Muscle,No,2505,6.8583162217659135,0
+536,Lev,Female,72,0-4 nodes,Submucosa,No,1652,4.522929500342231,1
+537,Lev+5FU,Female,68,0-4 nodes,Serosa,No,2441,6.683093771389459,0
+538,Obs,Female,59,0-4 nodes,Serosa,No,687,1.8809034907597535,1
+539,Lev+5FU,Male,59,0-4 nodes,Serosa,No,2179,5.965776865160849,0
+540,Lev+5FU,Female,71,More than 4 nodes,Serosa,Yes,2189,5.993155373032169,0
+541,Lev,Male,49,More than 4 nodes,Serosa,No,2472,6.767967145790554,0
+542,Lev+5FU,Male,70,0-4 nodes,Serosa,No,2111,5.779603011635865,0
+543,Lev+5FU,Male,55,More than 4 nodes,Serosa,No,2020,5.530458590006845,0
+544,Lev,Female,46,More than 4 nodes,Serosa,No,1161,3.1786447638603694,1
+545,Obs,Male,77,0-4 nodes,Serosa,No,2231,6.108145106091718,0
+546,Lev+5FU,Male,57,0-4 nodes,Serosa,No,2300,6.297056810403833,0
+547,Obs,Male,68,0-4 nodes,Serosa,No,2391,6.546201232032854,0
+548,Lev,Male,62,0-4 nodes,Serosa,No,759,2.078028747433265,1
+549,Obs,Male,44,More than 4 nodes,Serosa,No,166,0.4544832306639288,1
+550,Lev,Female,58,0-4 nodes,Serosa,No,2323,6.360027378507871,0
+551,Lev+5FU,Female,75,0-4 nodes,Serosa,No,2321,6.354551676933607,0
+552,Obs,Female,70,More than 4 nodes,Serosa,Yes,1976,5.409993155373032,0
+553,Obs,Male,82,More than 4 nodes,Serosa,No,2229,6.102669404517454,0
+554,Lev+5FU,Female,61,0-4 nodes,Serosa,No,1671,4.574948665297741,1
+555,Obs,Male,52,0-4 nodes,Serosa,No,1907,5.221081451060917,1
+556,Lev+5FU,Male,47,More than 4 nodes,Serosa,No,1783,4.8815879534565365,1
+557,Lev,Female,61,More than 4 nodes,Serosa,No,684,1.8726899383983573,1
+558,Lev+5FU,Male,39,More than 4 nodes,Serosa,No,441,1.2073921971252566,1
+559,Lev,Female,69,0-4 nodes,Muscle,No,902,2.4695414099931554,1
+560,Lev,Male,55,More than 4 nodes,Serosa,No,2244,6.143737166324435,0
+561,Obs,Female,56,More than 4 nodes,Serosa,Yes,2170,5.94113620807666,0
+562,Obs,Male,80,0-4 nodes,Serosa,No,1870,5.119780971937029,0
+563,Lev,Male,43,0-4 nodes,Serosa,No,2066,5.6563997262149215,0
+564,Lev,Male,83,0-4 nodes,Serosa,No,2030,5.557837097878165,0
+565,Obs,Female,85,0-4 nodes,Serosa,No,253,0.6926762491444216,1
+566,Lev+5FU,Male,61,0-4 nodes,Serosa,No,2047,5.604380561259411,0
+567,Lev,Female,47,More than 4 nodes,Contiguous,No,1768,4.8405201916495555,1
+568,Lev+5FU,Female,76,0-4 nodes,Serosa,No,2043,5.593429158110883,0
+569,Lev+5FU,Male,58,0-4 nodes,Serosa,No,2162,5.919233401779603,0
+570,Obs,Male,59,0-4 nodes,Muscle,No,2093,5.730321697467488,0
+571,Lev,Female,60,0-4 nodes,Serosa,No,2310,6.324435318275154,0
+572,Lev,Male,32,0-4 nodes,Serosa,No,2128,5.8261464750171115,1
+573,Obs,Male,56,0-4 nodes,Contiguous,No,1884,5.158110882956879,1
+574,Lev,Male,75,0-4 nodes,Serosa,No,219,0.5995893223819302,1
+575,Lev+5FU,Male,62,0-4 nodes,Serosa,No,2309,6.321697467488022,0
+576,Obs,Female,69,More than 4 nodes,Serosa,No,313,0.8569472963723477,1
+577,Lev,Male,72,0-4 nodes,Serosa,No,546,1.4948665297741273,1
+578,Obs,Female,54,0-4 nodes,Serosa,No,2213,6.05886379192334,1
+579,Lev+5FU,Male,72,0-4 nodes,Serosa,No,1856,5.08145106091718,1
+580,Lev+5FU,Female,27,0-4 nodes,Serosa,No,1421,3.890485968514716,0
+581,Lev+5FU,Female,62,0-4 nodes,Contiguous,No,460,1.2594113620807665,1
+582,Lev,Female,39,0-4 nodes,Submucosa,No,2173,5.949349760438056,0
+583,Lev+5FU,Female,60,0-4 nodes,Serosa,No,283,0.7748117727583846,1
+584,Lev+5FU,Male,55,More than 4 nodes,Serosa,Yes,34,0.09308692676249145,1
+585,Obs,Male,64,0-4 nodes,Serosa,No,2191,5.9986310746064335,0
+586,Lev,Female,68,More than 4 nodes,Serosa,No,2186,5.984941820670773,0
+587,Obs,Female,65,0-4 nodes,Serosa,No,1159,3.1731690622861053,1
+588,Lev+5FU,Female,66,0-4 nodes,Serosa,Yes,616,1.6865160848733745,1
+589,Lev,Male,39,0-4 nodes,Serosa,No,2270,6.2149212867898695,0
+590,Lev,Male,54,More than 4 nodes,Serosa,No,1061,2.9048596851471595,1
+591,Obs,Male,34,0-4 nodes,Serosa,Yes,591,1.6180698151950719,1
+592,Lev,Female,74,0-4 nodes,Serosa,No,2065,5.653661875427789,0
+593,Obs,Female,81,0-4 nodes,Serosa,Yes,208,0.5694729637234771,1
+594,Lev+5FU,Male,38,0-4 nodes,Serosa,No,2360,6.461327857631759,0
+595,Lev,Female,59,0-4 nodes,Serosa,No,2312,6.329911019849418,0
+596,Lev,Female,62,0-4 nodes,Serosa,No,1902,5.207392197125257,0
+597,Lev+5FU,Male,61,More than 4 nodes,Muscle,Yes,1814,4.9664613278576315,0
+598,Obs,Male,46,0-4 nodes,Serosa,Yes,2111,5.779603011635865,0
+599,Lev+5FU,Male,55,0-4 nodes,Serosa,No,2330,6.379192334017796,0
+600,Obs,Male,57,More than 4 nodes,Serosa,No,2202,6.028747433264887,0
+601,Lev,Female,38,0-4 nodes,Serosa,No,1295,3.5455167693360714,1
+602,Lev,Female,69,More than 4 nodes,Serosa,No,1918,5.25119780971937,0
+603,Obs,Female,79,More than 4 nodes,Muscle,No,2066,5.6563997262149215,0
+604,Lev+5FU,Female,71,0-4 nodes,Serosa,No,2136,5.848049281314168,0
+605,Lev,Male,74,0-4 nodes,Serosa,No,2289,6.26694045174538,0
+606,Lev+5FU,Female,30,More than 4 nodes,Serosa,Yes,576,1.5770020533880904,1
+607,Obs,Female,72,0-4 nodes,Serosa,No,2232,6.11088295687885,0
+608,Lev,Female,68,0-4 nodes,Serosa,Yes,1034,2.830937713894593,1
+609,Lev+5FU,Male,66,More than 4 nodes,Submucosa,Yes,583,1.596167008898015,1
+610,Obs,Male,63,0-4 nodes,Serosa,No,417,1.1416837782340863,1
+611,Lev+5FU,Female,52,0-4 nodes,Serosa,No,1905,5.215605749486653,0
+612,Lev,Male,64,0-4 nodes,Serosa,No,875,2.3956194387405887,1
+613,Lev+5FU,Male,68,0-4 nodes,Serosa,No,674,1.8453114305270362,1
+614,Lev,Male,74,0-4 nodes,Serosa,No,2185,5.982203969883641,0
+615,Lev+5FU,Male,32,0-4 nodes,Serosa,No,1151,3.1512662559890487,1
+616,Lev,Female,60,More than 4 nodes,Serosa,Yes,342,0.9363449691991786,1
+617,Obs,Female,39,More than 4 nodes,Serosa,No,2187,5.987679671457905,0
+618,Obs,Female,76,More than 4 nodes,Serosa,No,1434,3.9260780287474333,1
+619,Lev+5FU,Male,62,More than 4 nodes,Serosa,No,430,1.1772758384668036,1
+620,Lev,Female,41,0-4 nodes,Serosa,No,2339,6.403832991101985,0
+621,Lev+5FU,Male,35,0-4 nodes,Serosa,No,1365,3.7371663244353184,1
+622,Obs,Female,59,0-4 nodes,Serosa,No,2313,6.33264887063655,0
+623,Obs,Male,52,0-4 nodes,Serosa,No,2153,5.894592744695414,0
+624,Lev+5FU,Male,65,0-4 nodes,Serosa,No,2164,5.924709103353867,0
+625,Lev+5FU,Male,61,0-4 nodes,Serosa,No,2180,5.968514715947981,0
+626,Obs,Male,61,0-4 nodes,Serosa,No,2110,5.776865160848733,0
+627,Obs,Male,59,0-4 nodes,Serosa,No,2139,5.856262833675565,0
+628,Lev+5FU,Male,59,0-4 nodes,Serosa,No,2120,5.804243668720055,0
+629,Lev+5FU,Female,71,More than 4 nodes,Muscle,No,2197,6.015058179329227,1
+630,Obs,Male,39,0-4 nodes,Contiguous,No,453,1.2402464065708418,0
+631,Obs,Male,65,More than 4 nodes,Serosa,No,928,2.54072553045859,1
+632,Lev,Female,34,0-4 nodes,Serosa,Yes,675,1.8480492813141685,1
+633,Obs,Male,51,0-4 nodes,Serosa,Yes,2170,5.94113620807666,0
+634,Obs,Female,55,0-4 nodes,Serosa,No,2138,5.853524982888432,0
+635,Lev+5FU,Male,65,0-4 nodes,Serosa,No,2255,6.1738535249828885,0
+636,Lev+5FU,Female,71,More than 4 nodes,Serosa,No,2290,6.269678302532512,0
+637,Lev,Female,68,0-4 nodes,Serosa,Yes,1055,2.8884325804243667,1
+638,Lev,Female,59,0-4 nodes,Serosa,No,2347,6.425735797399041,0
+639,Lev,Male,66,0-4 nodes,Serosa,No,573,1.568788501026694,1
+640,Obs,Male,62,0-4 nodes,Muscle,No,2200,6.023271731690623,0
+641,Lev+5FU,Female,40,More than 4 nodes,Serosa,No,550,1.5058179329226558,1
+642,Lev,Male,64,0-4 nodes,Serosa,No,1405,3.8466803559206024,1
+643,Lev+5FU,Male,40,0-4 nodes,Serosa,Yes,2355,6.447638603696099,0
+644,Lev,Male,70,More than 4 nodes,Serosa,No,1186,3.247091033538672,1
+645,Lev,Male,66,0-4 nodes,Contiguous,No,1540,4.216290212183436,1
+646,Lev+5FU,Male,73,0-4 nodes,Muscle,Yes,2229,6.102669404517454,0
+647,Lev,Male,69,0-4 nodes,Serosa,No,969,2.652977412731006,1
+648,Obs,Male,58,0-4 nodes,Serosa,No,465,1.273100616016427,1
+649,Lev+5FU,Female,55,More than 4 nodes,Serosa,No,603,1.6509240246406571,1
+650,Lev,Female,53,More than 4 nodes,Serosa,No,997,2.729637234770705,1
+651,Lev,Male,52,0-4 nodes,Serosa,No,2274,6.225872689938399,0
+652,Obs,Female,62,0-4 nodes,Serosa,No,563,1.541409993155373,1
+653,Lev,Male,61,0-4 nodes,Serosa,No,1434,3.9260780287474333,1
+654,Lev+5FU,Female,69,0-4 nodes,Serosa,No,2316,6.3408624229979464,0
+655,Lev+5FU,Female,41,0-4 nodes,Serosa,Yes,692,1.894592744695414,1
+656,Obs,Male,64,0-4 nodes,Serosa,No,1447,3.9616700889801506,1
+657,Lev+5FU,Female,59,0-4 nodes,Serosa,No,428,1.1718001368925393,1
+658,Lev,Female,65,0-4 nodes,Muscle,No,2152,5.891854893908282,0
+659,Obs,Male,66,0-4 nodes,Serosa,No,854,2.3381245722108144,1
+660,Lev,Male,60,0-4 nodes,Serosa,No,2093,5.730321697467488,0
+661,Lev+5FU,Male,43,0-4 nodes,Serosa,No,2198,6.017796030116359,0
+662,Obs,Male,74,0-4 nodes,Serosa,No,2126,5.820670773442847,0
+663,Lev+5FU,Male,67,0-4 nodes,Muscle,No,2189,5.993155373032169,0
+664,Lev,Male,46,0-4 nodes,Serosa,Yes,2142,5.864476386036961,0
+665,Lev+5FU,Male,47,0-4 nodes,Muscle,No,2278,6.236824093086927,0
+666,Obs,Male,66,0-4 nodes,Serosa,Yes,622,1.702943189596167,1
+667,Lev+5FU,Female,36,More than 4 nodes,Serosa,Yes,2192,6.0013689253935665,0
+668,Obs,Male,62,0-4 nodes,Serosa,Yes,413,1.1307323750855578,1
+669,Lev,Female,69,0-4 nodes,Serosa,No,1191,3.260780287474333,1
+670,Obs,Female,76,0-4 nodes,Serosa,No,1139,3.1184120465434635,1
+671,Lev,Male,36,0-4 nodes,Serosa,Yes,165,0.4517453798767967,1
+672,Obs,Male,73,0-4 nodes,Muscle,No,2210,6.050650239561944,0
+673,Obs,Male,72,More than 4 nodes,Muscle,No,2227,6.09719370294319,0
+674,Lev,Male,61,0-4 nodes,Muscle,No,2076,5.683778234086242,0
+675,Obs,Male,58,0-4 nodes,Serosa,No,2132,5.83709787816564,0
+676,Lev+5FU,Female,52,0-4 nodes,Serosa,Yes,2084,5.705681040383299,0
+677,Obs,Male,66,0-4 nodes,Contiguous,No,1905,5.215605749486653,0
+678,Lev,Female,43,More than 4 nodes,Serosa,No,608,1.6646132785763177,1
+679,Lev+5FU,Male,60,0-4 nodes,Muscle,No,2066,5.6563997262149215,0
+680,Obs,Female,61,0-4 nodes,Serosa,No,2006,5.492128678986996,0
+681,Lev,Male,61,0-4 nodes,Muscle,No,2183,5.976728268309377,0
+682,Lev+5FU,Male,46,0-4 nodes,Submucosa,No,2099,5.746748802190281,0
+683,Lev,Male,73,0-4 nodes,Serosa,No,1879,5.144421629021219,0
+684,Obs,Female,65,0-4 nodes,Serosa,Yes,264,0.7227926078028748,1
+685,Lev+5FU,Female,61,0-4 nodes,Serosa,Yes,2107,5.768651608487337,0
+686,Lev,Male,65,More than 4 nodes,Serosa,No,743,2.0342231348391513,1
+687,Obs,Male,68,0-4 nodes,Serosa,No,966,2.64476386036961,1
+688,Lev+5FU,Male,63,0-4 nodes,Serosa,No,2076,5.683778234086242,0
+689,Lev,Male,72,0-4 nodes,Serosa,Yes,24,0.06570841889117043,1
+690,Lev+5FU,Female,74,0-4 nodes,Serosa,No,448,1.2265571526351813,1
+691,Lev,Female,45,More than 4 nodes,Serosa,No,909,2.48870636550308,1
+692,Lev,Female,66,0-4 nodes,Serosa,No,2188,5.990417522245037,0
+693,Obs,Male,38,0-4 nodes,Contiguous,Yes,469,1.2840520191649556,1
+694,Obs,Female,46,0-4 nodes,Contiguous,No,594,1.626283367556468,1
+695,Lev+5FU,Female,51,0-4 nodes,Serosa,No,2008,5.49760438056126,0
+696,Lev+5FU,Male,65,0-4 nodes,Contiguous,No,1276,3.4934976043805612,1
+697,Obs,Male,55,0-4 nodes,Serosa,No,957,2.620123203285421,1
+698,Obs,Male,58,0-4 nodes,Serosa,No,1950,5.338809034907597,1
+699,Lev+5FU,Male,65,0-4 nodes,Serosa,No,2668,7.304585900068446,0
+700,Lev+5FU,Female,46,0-4 nodes,Serosa,Yes,2250,6.160164271047228,0
+701,Lev,Female,57,0-4 nodes,Serosa,No,2191,5.9986310746064335,0
+702,Obs,Male,67,0-4 nodes,Serosa,No,2365,6.4750171115674195,0
+703,Lev,Female,75,0-4 nodes,Serosa,No,2331,6.381930184804928,0
+704,Lev,Male,64,More than 4 nodes,Serosa,No,1262,3.455167693360712,1
+705,Lev,Male,63,0-4 nodes,Serosa,No,1537,4.20807665982204,0
+706,Lev,Male,64,More than 4 nodes,Serosa,No,2387,6.535249828884326,0
+707,Obs,Male,59,0-4 nodes,Serosa,No,2235,6.119096509240246,0
+708,Lev,Female,78,0-4 nodes,Serosa,No,1980,5.420944558521561,0
+709,Lev+5FU,Male,63,0-4 nodes,Submucosa,No,578,1.5824777549623545,1
+710,Obs,Male,57,0-4 nodes,Serosa,No,1083,2.965092402464066,1
+711,Obs,Male,52,0-4 nodes,Serosa,No,1875,5.13347022587269,1
+712,Obs,Female,50,0-4 nodes,Serosa,No,2384,6.52703627652293,0
+713,Obs,Male,36,0-4 nodes,Serosa,Yes,563,1.541409993155373,1
+714,Lev+5FU,Female,50,0-4 nodes,Serosa,No,2076,5.683778234086242,0
+715,Obs,Male,53,0-4 nodes,Serosa,No,2025,5.544147843942505,0
+716,Lev+5FU,Male,48,More than 4 nodes,Serosa,No,2055,5.626283367556468,0
+717,Obs,Female,55,0-4 nodes,Serosa,No,1375,3.7645448323066395,1
+718,Lev+5FU,Male,47,0-4 nodes,Muscle,No,2350,6.433949349760438,0
+719,Lev,Female,74,0-4 nodes,Serosa,No,2200,6.023271731690623,0
+720,Lev+5FU,Male,53,0-4 nodes,Serosa,Yes,2222,6.083504449007529,0
+721,Obs,Male,55,More than 4 nodes,Serosa,No,2149,5.883641341546886,0
+722,Lev,Male,53,0-4 nodes,Muscle,No,2303,6.30527036276523,0
+723,Obs,Male,67,0-4 nodes,Contiguous,No,322,0.8815879534565366,1
+724,Lev,Male,56,0-4 nodes,Serosa,No,764,2.0917180013689256,1
+725,Lev+5FU,Female,30,0-4 nodes,Serosa,Yes,765,2.0944558521560577,1
+726,Lev,Female,56,More than 4 nodes,Serosa,No,93,0.2546201232032854,1
+727,Lev+5FU,Male,46,0-4 nodes,Serosa,Yes,1918,5.25119780971937,0
+728,Lev,Male,60,0-4 nodes,Muscle,No,1932,5.28952772073922,1
+729,Obs,Female,60,0-4 nodes,Muscle,No,2278,6.236824093086927,0
+730,Obs,Male,57,More than 4 nodes,Serosa,Yes,145,0.39698836413415467,1
+731,Lev+5FU,Female,42,0-4 nodes,Serosa,No,1913,5.23750855578371,0
+732,Obs,Male,58,0-4 nodes,Serosa,No,2176,5.9575633127994525,0
+733,Obs,Female,53,0-4 nodes,Serosa,No,1995,5.462012320328542,0
+734,Lev+5FU,Male,73,0-4 nodes,Serosa,No,2023,5.538672142368241,0
+735,Obs,Male,73,More than 4 nodes,Serosa,No,1935,5.297741273100616,0
+736,Obs,Male,57,More than 4 nodes,Serosa,No,2191,5.9986310746064335,0
+737,Lev+5FU,Female,77,0-4 nodes,Serosa,No,2191,5.9986310746064335,0
+738,Obs,Male,60,0-4 nodes,Serosa,No,1856,5.08145106091718,0
+739,Lev,Male,74,More than 4 nodes,Serosa,No,628,1.7193702943189597,1
+740,Lev+5FU,Male,70,0-4 nodes,Muscle,No,1976,5.409993155373032,0
+741,Obs,Female,53,More than 4 nodes,Serosa,No,1819,4.980150581793292,0
+742,Lev+5FU,Female,68,More than 4 nodes,Contiguous,No,141,0.3860369609856263,1
+743,Lev,Male,59,0-4 nodes,Serosa,Yes,422,1.1553730321697468,1
+744,Lev,Male,29,0-4 nodes,Serosa,Yes,2006,5.492128678986996,0
+745,Obs,Female,57,0-4 nodes,Muscle,No,2113,5.7850787132101305,0
+746,Obs,Male,61,0-4 nodes,Muscle,No,1823,4.991101984941821,0
+747,Obs,Male,68,0-4 nodes,Serosa,Yes,2170,5.94113620807666,0
+748,Lev+5FU,Male,49,More than 4 nodes,Serosa,No,1812,4.960985626283367,1
+749,Lev,Female,70,0-4 nodes,Serosa,No,1838,5.032169746748802,0
+750,Obs,Male,53,0-4 nodes,Serosa,Yes,1855,5.078713210130048,0
+751,Lev+5FU,Female,57,0-4 nodes,Serosa,Yes,269,0.7364818617385352,1
+752,Lev,Male,76,0-4 nodes,Serosa,No,2414,6.609171800136893,0
+753,Lev,Male,59,0-4 nodes,Muscle,No,2174,5.952087611225188,0
+754,Lev+5FU,Male,56,0-4 nodes,Muscle,No,2263,6.195756331279945,0
+755,Lev+5FU,Male,38,More than 4 nodes,Serosa,No,1495,4.093086926762491,1
+756,Lev,Female,61,More than 4 nodes,Serosa,No,314,0.8596851471594799,1
+757,Obs,Male,49,0-4 nodes,Serosa,No,2261,6.190280629705681,0
+758,Obs,Female,69,More than 4 nodes,Serosa,No,716,1.9603011635865846,1
+759,Obs,Male,53,0-4 nodes,Serosa,No,2190,5.9958932238193015,0
+760,Lev+5FU,Female,72,More than 4 nodes,Serosa,No,2331,6.381930184804928,0
+761,Lev,Female,57,0-4 nodes,Serosa,No,2187,5.987679671457905,0
+762,Lev,Male,73,0-4 nodes,Contiguous,No,602,1.648186173853525,1
+763,Lev+5FU,Female,58,0-4 nodes,Serosa,No,666,1.8234086242299794,1
+764,Lev+5FU,Male,69,More than 4 nodes,Serosa,No,138,0.37782340862423,1
+765,Obs,Female,69,0-4 nodes,Serosa,Yes,2001,5.478439425051334,0
+766,Lev+5FU,Female,47,More than 4 nodes,Serosa,No,887,2.428473648186174,1
+767,Lev,Female,80,0-4 nodes,Muscle,No,1207,3.3045859000684463,1
+768,Lev+5FU,Male,67,0-4 nodes,Serosa,No,1997,5.467488021902806,0
+769,Lev,Female,54,0-4 nodes,Serosa,No,1864,5.103353867214237,0
+770,Lev+5FU,Male,63,More than 4 nodes,Serosa,No,2422,6.631074606433949,0
+771,Lev,Female,65,More than 4 nodes,Serosa,Yes,444,1.215605749486653,1
+772,Lev+5FU,Female,65,0-4 nodes,Serosa,No,2375,6.50239561943874,0
+773,Obs,Female,48,0-4 nodes,Serosa,Yes,718,1.9657768651608487,1
+774,Obs,Male,52,0-4 nodes,Serosa,No,2204,6.034223134839151,0
+775,Obs,Male,67,0-4 nodes,Serosa,No,2120,5.804243668720055,0
+776,Lev,Female,70,More than 4 nodes,Serosa,No,766,2.0971937029431897,1
+777,Lev,Female,51,More than 4 nodes,Serosa,Yes,366,1.002053388090349,1
+778,Lev+5FU,Female,32,More than 4 nodes,Muscle,No,1752,4.7967145790554415,1
+779,Lev+5FU,Male,63,More than 4 nodes,Serosa,No,2183,5.976728268309377,0
+780,Obs,Female,81,0-4 nodes,Serosa,No,1902,5.207392197125257,0
+781,Obs,Male,66,More than 4 nodes,Contiguous,No,259,0.7091033538672142,1
+782,Lev+5FU,Female,60,0-4 nodes,Serosa,No,609,1.6673511293634498,1
+783,Obs,Female,81,0-4 nodes,Serosa,Yes,832,2.2778918548939084,1
+784,Obs,Male,66,0-4 nodes,Serosa,Yes,164,0.4490075290896646,1
+785,Lev,Male,78,0-4 nodes,Serosa,No,1828,5.004791238877481,0
+786,Lev,Female,46,0-4 nodes,Serosa,No,2147,5.878165639972622,0
+787,Obs,Female,57,More than 4 nodes,Serosa,No,201,0.5503080082135524,1
+788,Lev+5FU,Female,57,0-4 nodes,Submucosa,No,2221,6.080766598220397,0
+789,Lev+5FU,Female,67,0-4 nodes,Serosa,No,503,1.377138945927447,1
+790,Lev,Male,68,More than 4 nodes,Serosa,No,376,1.0294318959616702,1
+791,Lev+5FU,Female,38,0-4 nodes,Serosa,No,811,2.220396988364134,1
+792,Lev+5FU,Female,70,0-4 nodes,Serosa,No,1985,5.434633812457221,0
+793,Obs,Male,66,0-4 nodes,Serosa,No,2076,5.683778234086242,0
+794,Lev,Male,63,More than 4 nodes,Serosa,No,1154,3.159479808350445,1
+795,Lev+5FU,Male,72,More than 4 nodes,Muscle,No,844,2.3107460643394937,1
+796,Obs,Male,61,0-4 nodes,Serosa,Yes,1031,2.8227241615331966,1
+797,Lev+5FU,Male,46,0-4 nodes,Serosa,No,1302,3.564681724845996,1
+798,Lev+5FU,Female,36,0-4 nodes,Serosa,Yes,2169,5.938398357289528,0
+799,Obs,Female,69,0-4 nodes,Muscle,No,1929,5.281314168377824,0
+800,Lev+5FU,Female,75,0-4 nodes,Serosa,No,1800,4.9281314168377826,0
+801,Lev,Female,64,More than 4 nodes,Serosa,No,355,0.971937029431896,1
+802,Lev,Male,77,0-4 nodes,Serosa,No,669,1.8316221765913758,1
+803,Obs,Female,51,More than 4 nodes,Muscle,No,465,1.273100616016427,1
+804,Obs,Male,36,More than 4 nodes,Serosa,No,2157,5.905544147843942,0
+805,Obs,Male,56,More than 4 nodes,Serosa,No,929,2.543463381245722,1
+806,Lev,Female,63,0-4 nodes,Serosa,No,2242,6.138261464750171,0
+807,Lev,Male,64,0-4 nodes,Serosa,No,2212,6.056125941136208,0
+808,Lev,Male,44,0-4 nodes,Serosa,No,2148,5.880903490759754,0
+809,Lev,Male,73,More than 4 nodes,Serosa,Yes,171,0.4681724845995893,1
+810,Lev,Male,54,0-4 nodes,Contiguous,Yes,629,1.7221081451060918,1
+811,Lev,Male,44,0-4 nodes,Muscle,No,1829,5.007529089664613,1
+812,Lev,Male,30,More than 4 nodes,Serosa,No,1939,5.308692676249144,0
+813,Lev+5FU,Female,65,More than 4 nodes,Serosa,No,529,1.4483230663928817,1
+814,Obs,Female,68,0-4 nodes,Serosa,Yes,2130,5.831622176591376,0
+815,Obs,Female,56,0-4 nodes,Submucosa,No,1990,5.448323066392882,0
+816,Obs,Male,62,More than 4 nodes,Serosa,No,587,1.6071184120465434,1
+817,Lev,Female,36,More than 4 nodes,Muscle,No,1145,3.134839151266256,1
+818,Lev+5FU,Male,57,0-4 nodes,Serosa,No,2162,5.919233401779603,0
+819,Lev+5FU,Male,31,More than 4 nodes,Serosa,Yes,643,1.7604380561259412,1
+820,Lev,Male,39,More than 4 nodes,Serosa,No,2129,5.8288843258042435,0
+821,Obs,Male,53,0-4 nodes,Serosa,No,1437,3.9342915811088295,1
+822,Lev,Male,60,More than 4 nodes,Contiguous,Yes,512,1.4017796030116358,1
+823,Obs,Female,65,0-4 nodes,Serosa,Yes,2008,5.49760438056126,0
+824,Lev+5FU,Female,61,0-4 nodes,Serosa,No,1814,4.9664613278576315,0
+825,Lev,Female,77,0-4 nodes,Serosa,Yes,2161,5.916495550992471,0
+826,Obs,Female,48,More than 4 nodes,Serosa,Yes,506,1.3853524982888432,1
+827,Obs,Male,77,0-4 nodes,Serosa,No,1482,4.057494866529774,1
+828,Lev,Male,69,More than 4 nodes,Serosa,No,1964,5.377138945927447,0
+829,Lev+5FU,Female,36,More than 4 nodes,Serosa,No,693,1.8973305954825461,1
+830,Lev+5FU,Female,64,0-4 nodes,Serosa,No,592,1.620807665982204,1
+831,Lev+5FU,Male,70,0-4 nodes,Muscle,No,2207,6.0424366872005475,0
+832,Lev+5FU,Female,74,0-4 nodes,Serosa,No,2181,5.971252566735113,0
+833,Lev+5FU,Male,63,More than 4 nodes,Serosa,No,696,1.9055441478439425,1
+834,Lev,Female,52,More than 4 nodes,Serosa,No,257,0.70362765229295,1
+835,Lev,Female,54,0-4 nodes,Serosa,No,2171,5.943874058863792,1
+836,Lev+5FU,Female,54,0-4 nodes,Serosa,Yes,2209,6.047912388774812,0
+837,Lev,Female,41,0-4 nodes,Serosa,Yes,1122,3.0718685831622174,1
+838,Obs,Female,61,0-4 nodes,Serosa,No,936,2.5626283367556466,1
+839,Lev+5FU,Female,34,More than 4 nodes,Serosa,Yes,601,1.6454483230663928,1
+840,Obs,Female,59,0-4 nodes,Serosa,Yes,2265,6.201232032854209,0
+841,Lev+5FU,Female,57,0-4 nodes,Serosa,No,2198,6.017796030116359,0
+842,Obs,Female,39,More than 4 nodes,Muscle,No,275,0.7529089664613279,1
+843,Obs,Male,74,0-4 nodes,Serosa,No,1195,3.271731690622861,1
+844,Lev,Male,45,0-4 nodes,Serosa,Yes,2099,5.746748802190281,0
+845,Lev+5FU,Female,66,0-4 nodes,Serosa,No,2165,5.927446954141,0
+846,Lev,Male,60,0-4 nodes,Serosa,No,2212,6.056125941136208,0
+847,Lev+5FU,Male,73,0-4 nodes,Serosa,No,355,0.971937029431896,1
+848,Obs,Female,76,0-4 nodes,Muscle,No,2097,5.7412731006160165,0
+849,Lev,Female,79,0-4 nodes,Serosa,Yes,56,0.15331964407939766,1
+850,Lev,Male,47,0-4 nodes,Serosa,Yes,589,1.6125941136208077,1
+851,Obs,Male,60,More than 4 nodes,Serosa,No,510,1.3963039014373717,1
+852,Lev,Female,62,0-4 nodes,Serosa,No,2250,6.160164271047228,0
+853,Obs,Male,18,0-4 nodes,Muscle,Yes,612,1.675564681724846,1
+854,Lev,Female,75,More than 4 nodes,Serosa,No,2284,6.253251197809719,0
+855,Lev,Female,56,0-4 nodes,Serosa,No,1992,5.453798767967146,0
+856,Lev+5FU,Male,70,More than 4 nodes,Muscle,Yes,251,0.6872005475701575,1
+857,Lev+5FU,Female,54,0-4 nodes,Muscle,No,2070,5.66735112936345,0
+858,Obs,Female,64,0-4 nodes,Serosa,No,1209,3.3100616016427105,1
+859,Lev,Female,63,0-4 nodes,Serosa,No,2122,5.809719370294319,0
+860,Lev,Female,52,0-4 nodes,Serosa,Yes,2111,5.779603011635865,0
+861,Lev+5FU,Female,71,More than 4 nodes,Serosa,No,274,0.7501711156741958,1
+862,Lev+5FU,Female,54,0-4 nodes,Serosa,No,1306,3.575633127994524,1
+863,Lev,Female,27,0-4 nodes,Muscle,No,1325,3.6276522929500343,1
+864,Obs,Male,68,More than 4 nodes,Serosa,No,1968,5.388090349075975,0
+865,Obs,Female,49,0-4 nodes,Serosa,No,753,2.0616016427104724,1
+866,Obs,Male,61,0-4 nodes,Contiguous,No,760,2.080766598220397,1
+867,Lev+5FU,Male,40,More than 4 nodes,Serosa,No,1861,5.0951403148528405,0
+868,Lev+5FU,Male,38,0-4 nodes,Serosa,No,1138,3.1156741957563314,1
+869,Obs,Female,56,0-4 nodes,Muscle,No,2167,5.932922655715264,0
+870,Lev+5FU,Male,79,0-4 nodes,Serosa,Yes,1944,5.322381930184805,0
+871,Obs,Female,55,More than 4 nodes,Serosa,No,372,1.0184804928131417,1
+872,Obs,Female,59,0-4 nodes,Submucosa,No,1792,4.906228610540725,0
+873,Lev,Male,36,0-4 nodes,Serosa,No,986,2.6995208761122518,1
+874,Lev+5FU,Female,63,0-4 nodes,Serosa,Yes,2378,6.510609171800137,0
+875,Obs,Male,27,More than 4 nodes,Serosa,No,390,1.0677618069815196,1
+876,Lev,Female,66,0-4 nodes,Muscle,No,642,1.757700205338809,1
+877,Lev,Male,63,0-4 nodes,Serosa,No,2345,6.420260095824777,0
+878,Lev,Male,64,0-4 nodes,Muscle,No,2254,6.1711156741957565,0
+879,Obs,Female,78,0-4 nodes,Serosa,No,2118,5.798767967145791,0
+880,Lev+5FU,Female,66,0-4 nodes,Serosa,Yes,1831,5.0130047912388775,1
+881,Obs,Female,64,0-4 nodes,Serosa,No,2167,5.932922655715264,0
+882,Obs,Male,68,0-4 nodes,Serosa,No,1198,3.2799452429842573,1
+883,Lev+5FU,Male,35,0-4 nodes,Serosa,No,2050,5.6125941136208075,0
+884,Lev+5FU,Male,64,0-4 nodes,Serosa,No,271,0.7419575633127995,1
+885,Lev,Female,60,0-4 nodes,Muscle,No,2138,5.853524982888432,0
+886,Obs,Female,55,0-4 nodes,Serosa,Yes,1891,5.177275838466803,0
+887,Obs,Male,39,More than 4 nodes,Serosa,No,1313,3.594798083504449,1
+888,Lev+5FU,Male,67,0-4 nodes,Serosa,No,1853,5.073237508555784,0
+889,Lev,Male,55,0-4 nodes,Serosa,Yes,2130,5.831622176591376,0
+890,Lev,Male,61,More than 4 nodes,Serosa,No,150,0.4106776180698152,1
+891,Lev,Female,67,More than 4 nodes,Serosa,No,759,2.078028747433265,1
+892,Lev,Male,62,0-4 nodes,Serosa,No,2100,5.749486652977413,0
+893,Lev+5FU,Female,52,0-4 nodes,Serosa,No,2101,5.752224503764545,0
+894,Lev,Male,80,0-4 nodes,Serosa,No,942,2.5790554414784395,1
+895,Obs,Female,51,More than 4 nodes,Serosa,No,1823,4.991101984941821,0
+896,Obs,Male,74,0-4 nodes,Submucosa,No,665,1.8206707734428473,1
+897,Obs,Male,70,0-4 nodes,Serosa,Yes,1656,4.5338809034907595,1
+898,Lev+5FU,Male,73,0-4 nodes,Serosa,No,1969,5.390828199863107,0
+899,Lev,Female,56,0-4 nodes,Contiguous,No,2190,5.9958932238193015,0
+900,Obs,Female,70,More than 4 nodes,Serosa,Yes,576,1.5770020533880904,1
+901,Lev,Male,68,More than 4 nodes,Serosa,No,1103,3.0198494182067077,1
+902,Lev,Male,51,0-4 nodes,Serosa,No,1046,2.863791923340178,1
+903,Lev+5FU,Female,56,0-4 nodes,Serosa,No,1929,5.281314168377824,0
+904,Obs,Male,71,More than 4 nodes,Serosa,No,125,0.34223134839151265,1
+905,Obs,Female,63,0-4 nodes,Serosa,No,187,0.5119780971937029,1
+906,Lev,Male,82,0-4 nodes,Serosa,No,939,2.5708418891170433,1
+907,Obs,Female,68,More than 4 nodes,Serosa,No,887,2.428473648186174,1
+908,Obs,Female,55,0-4 nodes,Serosa,No,1803,4.936344969199179,0
+909,Lev+5FU,Male,71,0-4 nodes,Serosa,No,2018,5.5249828884325805,0
+910,Lev,Female,68,More than 4 nodes,Serosa,No,1509,4.131416837782341,1
+911,Lev,Male,60,More than 4 nodes,Serosa,No,314,0.8596851471594799,1
+912,Lev,Male,72,0-4 nodes,Serosa,No,1971,5.3963039014373715,0
+913,Lev+5FU,Male,69,0-4 nodes,Serosa,Yes,1827,5.002053388090349,0
+914,Obs,Female,46,0-4 nodes,Muscle,Yes,1079,2.954140999315537,1
+915,Lev,Female,42,More than 4 nodes,Serosa,No,2114,5.7878165639972625,0
+916,Obs,Female,37,More than 4 nodes,Serosa,No,1262,3.455167693360712,1
+917,Obs,Female,71,More than 4 nodes,Serosa,No,259,0.7091033538672142,1
+918,Lev,Male,50,More than 4 nodes,Muscle,No,323,0.8843258042436687,1
+919,Lev,Female,70,0-4 nodes,Muscle,Yes,678,1.8562628336755647,1
+920,Lev+5FU,Female,70,More than 4 nodes,Muscle,No,1827,5.002053388090349,0
+921,Lev,Male,58,0-4 nodes,Contiguous,Yes,1399,3.8302532511978096,1
+922,Lev+5FU,Female,70,0-4 nodes,Serosa,No,1022,2.7980835044490076,1
+923,Lev+5FU,Male,55,0-4 nodes,Serosa,Yes,2240,6.132785763175907,0
+924,Obs,Male,64,0-4 nodes,Serosa,Yes,2158,5.908281998631074,0
+925,Lev+5FU,Male,71,0-4 nodes,Serosa,No,1875,5.13347022587269,0
+926,Lev,Female,72,0-4 nodes,Serosa,No,2154,5.897330595482546,0
+927,Lev,Male,76,0-4 nodes,Serosa,No,1018,2.7871321013004793,1
+928,Lev+5FU,Female,48,More than 4 nodes,Serosa,Yes,2072,5.672826830937714,0
+929,Lev,Female,66,0-4 nodes,Serosa,Yes,1820,4.982888432580425,0
